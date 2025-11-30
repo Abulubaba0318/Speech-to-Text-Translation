@@ -13,7 +13,7 @@ import numpy as np
 
 init(autoreset=True)
 
-MODEL_PATH = "vosk-model-small-en-us-0.15" 
+MODEL_PATH = "" 
 SAMPLE_RATE = 16000
 CHUNK_DURATION = 1.0
 WRITE_TO_KEYBOARD = False   
@@ -76,3 +76,4 @@ try:
 except KeyboardInterrupt:
     print(Fore.RED + "\nTranscription stopped by user. Exiting...")
     exit(0)
+
