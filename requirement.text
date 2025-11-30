@@ -1,0 +1,7 @@
+sounddevice
+vosk
+numpy
+colorama
+scipy
+pyautogui
+gradio
