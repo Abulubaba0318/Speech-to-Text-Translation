@@ -4,7 +4,7 @@ import queue
 import json
 import gradio as gr
 
-MODEL_PATH = "vosk-model-small-en-us-0.15"
+MODEL_PATH = ""
 SAMPLE_RATE = 16000
 BLOCK_SIZE = 3000
 
@@ -45,3 +45,4 @@ with gr.Blocks() as demo:
     start_btn.click(speech_stream, outputs = output_box)
 
 demo.launch()
+
